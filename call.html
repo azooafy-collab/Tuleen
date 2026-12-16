@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>نموذج الاتصال - تولين سعد سليمان</title>
+</head>
+<body bgcolor="#f4f8ff">
+  <p><a href="Home.html">العودة إلى الصفحة الرئيسية</a></p>
+
+  <h2>نموذج الاتصال</h2>
+
+  <form action="#" method="post">
+    <p>
+      <label for="fullname">الاسم:</label>
+      <input type="text" id="fullname" name="fullname" required>
+    </p>
+
+    <p>
+      <label for="email">البريد الإلكتروني:</label>
+      <input type="email" id="email" name="email" required>
+    </p>
+
+    <p>
+      <label for="password">كلمة المرور:</label>
+      <input type="password" id="password" name="password" required>
+    </p>
+
+    <fieldset>
+      <legend>المرحلة الدراسية</legend>
+      <input type="radio" id="elem" name="stage" value="ابتدائي">
+      <label for="elem">ابتدائي</label>
+
+      <input type="radio" id="mid" name="stage" value="متوسط">
+      <label for="mid">متوسط</label>
+
+      <input type="radio" id="sec" name="stage" value="ثانوي">
+      <label for="sec">ثانوي</label>
+
+      <input type="radio" id="uni" name="stage" value="جامعي">
+      <label for="uni">جامعي</label>
+    </fieldset>
+
+    <br>
+    <button type="submit">إرسال</button>
+  </form>
+</body>
+</html>
